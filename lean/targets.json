@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-152301-576F-ShiftedPascalFirstHundredOrders",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ad4c306132a4cf104500fd9f1ef23fd58c61d0ea1300c3154abc08c9657b469c",
+      "source": {
+        "revision": "517a623033f3fa57f07c4f94563fe5d10b4da483",
+        "path": "README.md",
+        "sha256": "87e6a6406fc029ad1afeaecb7655ceb3fcde5e8500c6ea17c4537a302ae62274",
+        "authors": [
+          "Philip Weiss"
+        ],
+        "locator": "MathOverflow 515444, revision 1, reported determinant computation immediately before the question",
+        "prior_credit": "Philip Weiss reported the finite computation on MathOverflow. We record that claim without an independent rerun. Open Math Agents also records the separate result for order five."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $1\\le n\\le 100$, set $(P_n)_{ij}=\\binom{i+1}{j}$ for $0\\le i,j<n$. Then $\\det(tI_n-P_n)$ is irreducible in $\\mathbb Q[t]$.",
+          "title": "The first hundred orders of the shifted Pascal matrix",
+          "value": "The finite claim includes every order through one hundred. The known calculation for order five covers only one entry of this range."
+        },
+        "zh": {
+          "statement": "对每个整数 $1\\le n\\le 100$，令 $(P_n)_{ij}=\\binom{i+1}{j}$，其中 $0\\le i,j<n$。则 $\\det(tI_n-P_n)$ 在 $\\mathbb Q[t]$ 中不可约。",
+          "title": "移位帕斯卡矩阵前一百阶的不可约性",
+          "value": "有限命题要求覆盖从一阶到一百阶的每个阶数，已有的五阶结果仅覆盖其中一项。"
+        }
+      }
+    }
+  }
 }
