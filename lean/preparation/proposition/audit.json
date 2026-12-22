@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Order one gives the polynomial t minus one. Order one hundred is part of the independent finite replay, and zero lies outside the interval.",
+      "clause": "matrix",
+      "conclusion": "At each required order the characteristic polynomial of that specific matrix is irreducible over the rationals.",
+      "definitions": "The entry casts the binomial coefficient with upper argument the zero-based row plus one and lower argument the zero-based column to the rational field.",
+      "dependencies": "Mathlib supplies the natural binomial coefficient, rational matrix and characteristic polynomial. Monic integer matrix polynomials transfer to the rational field by scalar extension.",
+      "hypotheses": "Positive orders only are legal. Its square dimension equals the given order and fixes both finite index sets. The coefficient field is the rationals.",
+      "nonvacuity": "The shifted matrix at order two has rows one, one and one, two. Its characteristic polynomial has coefficients one, minus three, one in ascending order.",
+      "quantifiers": "Every natural matrix order in the inclusive interval from one to one hundred is required.",
+      "scope_and_credit": "This is the reported finite run of Philip Weiss from the fixed revision. The independent FLINT replay confirms all its orders.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one gives the polynomial t minus one. Order one hundred is part of the independent finite replay, and zero lies outside the interval.",
+      "clause": "indices",
+      "conclusion": "At each required order the characteristic polynomial of that specific matrix is irreducible over the rationals.",
+      "definitions": "Fin n places both row and column indices in the zero-based interval from zero to one less than n.",
+      "dependencies": "Mathlib supplies the natural binomial coefficient, rational matrix and characteristic polynomial. Monic integer matrix polynomials transfer to the rational field by scalar extension.",
+      "hypotheses": "Positive orders only are legal. Its square dimension equals the given order and fixes both finite index sets. The coefficient field is the rationals.",
+      "nonvacuity": "The shifted matrix at order two has rows one, one and one, two. Its characteristic polynomial has coefficients one, minus three, one in ascending order.",
+      "quantifiers": "Every natural matrix order in the inclusive interval from one to one hundred is required.",
+      "scope_and_credit": "This is the reported finite run of Philip Weiss from the fixed revision. The independent FLINT replay confirms all its orders.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one gives the polynomial t minus one. Order one hundred is part of the independent finite replay, and zero lies outside the interval.",
+      "clause": "field",
+      "conclusion": "At each required order the characteristic polynomial of that specific matrix is irreducible over the rationals.",
+      "definitions": "The integer binomial entries are embedded into the field of rational numbers before forming the polynomial.",
+      "dependencies": "Mathlib supplies the natural binomial coefficient, rational matrix and characteristic polynomial. Monic integer matrix polynomials transfer to the rational field by scalar extension.",
+      "hypotheses": "Positive orders only are legal. Its square dimension equals the given order and fixes both finite index sets. The coefficient field is the rationals.",
+      "nonvacuity": "The shifted matrix at order two has rows one, one and one, two. Its characteristic polynomial has coefficients one, minus three, one in ascending order.",
+      "quantifiers": "Every natural matrix order in the inclusive interval from one to one hundred is required.",
+      "scope_and_credit": "This is the reported finite run of Philip Weiss from the fixed revision. The independent FLINT replay confirms all its orders.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one gives the polynomial t minus one. Order one hundred is part of the independent finite replay, and zero lies outside the interval.",
+      "clause": "determinant",
+      "conclusion": "At each required order the characteristic polynomial of that specific matrix is irreducible over the rationals.",
+      "definitions": "Matrix.charpoly computes the determinant of the variable times the identity minus the matrix, with polynomial coefficients.",
+      "dependencies": "Mathlib supplies the natural binomial coefficient, rational matrix and characteristic polynomial. Monic integer matrix polynomials transfer to the rational field by scalar extension.",
+      "hypotheses": "Positive orders only are legal. Its square dimension equals the given order and fixes both finite index sets. The coefficient field is the rationals.",
+      "nonvacuity": "The shifted matrix at order two has rows one, one and one, two. Its characteristic polynomial has coefficients one, minus three, one in ascending order.",
+      "quantifiers": "Every natural matrix order in the inclusive interval from one to one hundred is required.",
+      "scope_and_credit": "This is the reported finite run of Philip Weiss from the fixed revision. The independent FLINT replay confirms all its orders.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one gives the polynomial t minus one. Order one hundred is part of the independent finite replay, and zero lies outside the interval.",
+      "clause": "irreducible",
+      "conclusion": "The rational polynomial has no decomposition into a product of two nonunits. The asserted irreducibility is tested over the field of rational coefficients.",
+      "definitions": "The entry casts the binomial coefficient with upper argument the zero-based row plus one and lower argument the zero-based column to the rational field.",
+      "dependencies": "Mathlib supplies the natural binomial coefficient, rational matrix and characteristic polynomial. Monic integer matrix polynomials transfer to the rational field by scalar extension.",
+      "hypotheses": "Positive orders only are legal. Its square dimension equals the given order and fixes both finite index sets. The coefficient field is the rationals.",
+      "nonvacuity": "The shifted matrix at order two has rows one, one and one, two. Its characteristic polynomial has coefficients one, minus three, one in ascending order.",
+      "quantifiers": "Every natural matrix order in the inclusive interval from one to one hundred is required.",
+      "scope_and_credit": "This is the reported finite run of Philip Weiss from the fixed revision. The independent FLINT replay confirms all its orders.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one gives the polynomial t minus one. Order one hundred is part of the independent finite replay, and zero lies outside the interval.",
+      "clause": "finite",
+      "conclusion": "At each required order the characteristic polynomial of that specific matrix is irreducible over the rationals.",
+      "definitions": "The entry casts the binomial coefficient with upper argument the zero-based row plus one and lower argument the zero-based column to the rational field.",
+      "dependencies": "Mathlib supplies the natural binomial coefficient, rational matrix and characteristic polynomial. Monic integer matrix polynomials transfer to the rational field by scalar extension.",
+      "hypotheses": "Positive orders only are legal. Its square dimension equals the given order and fixes both finite index sets. The coefficient field is the rationals.",
+      "nonvacuity": "The independent run built the original integers for every positive order through one hundred and factored each monic characteristic polynomial exactly.",
+      "quantifiers": "Every natural matrix order in the inclusive interval from one to one hundred is required.",
+      "scope_and_credit": "This is the reported finite run of Philip Weiss from the fixed revision. The independent FLINT replay confirms all its orders.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "75f9538267723089ee080bbdb2252e91fe32ffe79fff850cc5889591f285911d",
+  "repository": "lean4human/L4H-20261222-152301-576F-ShiftedPascalFirstHundredOrders",
+  "reviewer_operation": "site-review-9AhSsNc05uGlBGanLE2pF4xL_jzAu9LNMptJ6SzSHXY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Every natural matrix order in the inclusive interval from one to one hundred is required. At each required order the characteristic polynomial of that specific matrix is irreducible over the rationals. The entries start with binomial row one and take only the original first columns. https://mathoverflow.net/questions/515444/does-shifting-pascal-s-triangle-give-irreducible-characteristic-polynomials",
+  "source_digest": "87e6a6406fc029ad1afeaecb7655ceb3fcde5e8500c6ea17c4537a302ae62274",
+  "target_id": "proposition"
+}
