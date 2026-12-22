@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "ad4c306132a4cf104500fd9f1ef23fd58c61d0ea1300c3154abc08c9657b469c",
-      "source": {
-        "revision": "517a623033f3fa57f07c4f94563fe5d10b4da483",
-        "path": "README.md",
-        "sha256": "87e6a6406fc029ad1afeaecb7655ceb3fcde5e8500c6ea17c4537a302ae62274",
-        "authors": [
-          "Philip Weiss"
-        ],
-        "locator": "MathOverflow 515444, revision 1, reported determinant computation immediately before the question",
-        "prior_credit": "Philip Weiss reported the finite computation on MathOverflow. We record that claim without an independent rerun. Open Math Agents also records the separate result for order five."
-      },
       "reading": {
         "en": {
           "statement": "For every integer $1\\le n\\le 100$, set $(P_n)_{ij}=\\binom{i+1}{j}$ for $0\\le i,j<n$. Then $\\det(tI_n-P_n)$ is irreducible in $\\mathbb Q[t]$.",
@@ -35,7 +23,43 @@
           "title": "移位帕斯卡矩阵前一百阶的不可约性",
           "value": "有限命题要求覆盖从一阶到一百阶的每个阶数，已有的五阶结果仅覆盖其中一项。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Both endpoints are included. The bound applies to the dimension. All coefficients are rational.",
+        "correspondence": {
+          "conclusion": "For every integer $1\\le n\\le 100$, set $(P_n)_{ij}=\\binom{i+1}{j}$ for $0\\le i,j<n$. Then $\\det(tI_n-P_n)$ is irreducible in $\\mathbb Q[t]$.",
+          "correspondence": "The row and column types range from zero through one less than the dimension. Nat.choose is evaluated before casting to the rationals. Matrix.charpoly takes the determinant of the variable times the identity minus the matrix. Irreducible applies in the polynomial ring over the rationals.",
+          "definitions": "Rows and columns both start at zero. Use the first $n$ columns of rows $1$ through $n$ of Pascal's triangle, with $\\binom{i+1}{j}=0$ if $j>i+1$. Here $I_n$ is the identity matrix and $t$ an indeterminate.",
+          "hypotheses": "Rows and columns both start at zero. Use the first $n$ columns of rows $1$ through $n$ of Pascal's triangle, with $\\binom{i+1}{j}=0$ if $j>i+1$. Here $I_n$ is the identity matrix and $t$ an indeterminate.",
+          "reviewer": "site-review-9AhSsNc05uGlBGanLE2pF4xL_jzAu9LNMptJ6SzSHXY",
+          "scope": "Both endpoints are included. The bound applies to the dimension. All coefficients are rational.",
+          "source_statement": "For every integer $1\\le n\\le 100$, set $(P_n)_{ij}=\\binom{i+1}{j}$ for $0\\le i,j<n$. Then $\\det(tI_n-P_n)$ is irreducible in $\\mathbb Q[t]$."
+        },
+        "dependencies": "Binomial coefficients, finite index types, rational matrices, characteristic polynomials and polynomial irreducibility.",
+        "domains": "Rows and columns both start at zero. Use the first $n$ columns of rows $1$ through $n$ of Pascal's triangle, with $\\binom{i+1}{j}=0$ if $j>i+1$. Here $I_n$ is the identity matrix and $t$ an indeterminate.",
+        "evidence": {
+          "audit_sha256": "261b7f07526392c1e6b05b71a4a0a2eeb83c0610718cfe540cd80296e7cb58bf",
+          "owner_pull_request": 1,
+          "proposal_sha256": "75f9538267723089ee080bbdb2252e91fe32ffe79fff850cc5889591f285911d"
+        },
+        "nonvacuity": "In dimension one the only matrix entry is one.",
+        "preparer": "site-publication-517a623033f3fa57f07c4f94563fe5d10b4da483",
+        "reviewer": "site-review-9AhSsNc05uGlBGanLE2pF4xL_jzAu9LNMptJ6SzSHXY",
+        "source_sha256": "87e6a6406fc029ad1afeaecb7655ceb3fcde5e8500c6ea17c4537a302ae62274",
+        "target_digest": "ad4c306132a4cf104500fd9f1ef23fd58c61d0ea1300c3154abc08c9657b469c"
+      },
+      "source": {
+        "authors": [
+          "Philip Weiss"
+        ],
+        "locator": "MathOverflow 515444, revision 1, reported determinant computation immediately before the question",
+        "path": "README.md",
+        "prior_credit": "Philip Weiss reported the finite computation on MathOverflow. We record that claim without an independent rerun. Open Math Agents also records the separate result for order five.",
+        "revision": "517a623033f3fa57f07c4f94563fe5d10b4da483",
+        "sha256": "87e6a6406fc029ad1afeaecb7655ceb3fcde5e8500c6ea17c4537a302ae62274"
+      },
+      "state": "ready",
+      "target_digest": "ad4c306132a4cf104500fd9f1ef23fd58c61d0ea1300c3154abc08c9657b469c"
     }
   }
 }

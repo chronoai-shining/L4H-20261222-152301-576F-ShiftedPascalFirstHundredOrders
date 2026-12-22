@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "\\binom{i+1}{j}",
+      "id": "matrix",
+      "lean_fragment": "Nat.choose (i.val + 1) j.val",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "0\\le i,j<n",
+      "id": "indices",
+      "lean_fragment": "Matrix (Fin n) (Fin n) ℚ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\mathbb Q",
+      "id": "field",
+      "lean_fragment": "j.val : ℚ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\det(tI_n-P_n)",
+      "id": "determinant",
+      "lean_fragment": "(mo515444Matrix n).charpoly",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "irreducible over",
+      "id": "irreducible",
+      "lean_fragment": "Irreducible (mo515444Matrix n).charpoly",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "1\\le n\\le100",
+      "id": "finite",
+      "lean_fragment": "∀ n : ℕ, 1 ≤ n → n ≤ 100 →",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-517a623033f3fa57f07c4f94563fe5d10b4da483",
+  "reading": {
+    "en": {
+      "contribution": "The finite claim includes every order through one hundred. The known calculation for order five covers only one entry of this range.",
+      "credit": "Philip Weiss reported the finite computation on MathOverflow. We record that claim without an independent rerun. Open Math Agents also records the separate result for order five.",
+      "motivation": "How far does the computation reported by the question's author go?",
+      "statement": "For every integer $1\\le n\\le 100$, set $(P_n)_{ij}=\\binom{i+1}{j}$ for $0\\le i,j<n$. Then $\\det(tI_n-P_n)$ is irreducible in $\\mathbb Q[t]$.",
+      "title": "The first hundred orders of the shifted Pascal matrix"
+    },
+    "zh": {
+      "contribution": "有限命题要求覆盖从一阶到一百阶的每个阶数，已有的五阶结果仅覆盖其中一项。",
+      "credit": "Philip Weiss 在 MathOverflow 报告了有限范围内的计算。这里按原文登记，未独立重跑。Open Math Agents 另有五阶情形的结果。",
+      "motivation": "原作者报告的计算核对到了多少阶？",
+      "statement": "对每个整数 $1\\le n\\le 100$，令 $(P_n)_{ij}=\\binom{i+1}{j}$，其中 $0\\le i,j<n$。则 $\\det(tI_n-P_n)$ 在 $\\mathbb Q[t]$ 中不可约。",
+      "title": "移位帕斯卡矩阵前一百阶的不可约性"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-152301-576F-ShiftedPascalFirstHundredOrders",
+  "review_scope": {
+    "boundary_cases": "Both endpoints are included. The bound applies to the dimension. All coefficients are rational.",
+    "correspondence": {
+      "conclusion": "For every integer $1\\le n\\le 100$, set $(P_n)_{ij}=\\binom{i+1}{j}$ for $0\\le i,j<n$. Then $\\det(tI_n-P_n)$ is irreducible in $\\mathbb Q[t]$.",
+      "correspondence": "The row and column types range from zero through one less than the dimension. Nat.choose is evaluated before casting to the rationals. Matrix.charpoly takes the determinant of the variable times the identity minus the matrix. Irreducible applies in the polynomial ring over the rationals.",
+      "definitions": "Rows and columns both start at zero. Use the first $n$ columns of rows $1$ through $n$ of Pascal's triangle, with $\\binom{i+1}{j}=0$ if $j>i+1$. Here $I_n$ is the identity matrix and $t$ an indeterminate.",
+      "hypotheses": "Rows and columns both start at zero. Use the first $n$ columns of rows $1$ through $n$ of Pascal's triangle, with $\\binom{i+1}{j}=0$ if $j>i+1$. Here $I_n$ is the identity matrix and $t$ an indeterminate.",
+      "reviewer": "site-review-9AhSsNc05uGlBGanLE2pF4xL_jzAu9LNMptJ6SzSHXY",
+      "scope": "Both endpoints are included. The bound applies to the dimension. All coefficients are rational.",
+      "source_statement": "For every integer $1\\le n\\le 100$, set $(P_n)_{ij}=\\binom{i+1}{j}$ for $0\\le i,j<n$. Then $\\det(tI_n-P_n)$ is irreducible in $\\mathbb Q[t]$."
+    },
+    "dependencies": "Binomial coefficients, finite index types, rational matrices, characteristic polynomials and polynomial irreducibility.",
+    "domains": "Rows and columns both start at zero. Use the first $n$ columns of rows $1$ through $n$ of Pascal's triangle, with $\\binom{i+1}{j}=0$ if $j>i+1$. Here $I_n$ is the identity matrix and $t$ an indeterminate.",
+    "nonvacuity": "In dimension one the only matrix entry is one.",
+    "preparer": "site-publication-517a623033f3fa57f07c4f94563fe5d10b4da483",
+    "reviewer": "site-review-9AhSsNc05uGlBGanLE2pF4xL_jzAu9LNMptJ6SzSHXY",
+    "source_sha256": "87e6a6406fc029ad1afeaecb7655ceb3fcde5e8500c6ea17c4537a302ae62274",
+    "target_digest": "ad4c306132a4cf104500fd9f1ef23fd58c61d0ea1300c3154abc08c9657b469c"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Philip Weiss"
+    ],
+    "locator": "MathOverflow 515444, revision 1, reported determinant computation immediately before the question",
+    "path": "README.md",
+    "prior_credit": "Philip Weiss reported the finite computation on MathOverflow. We record that claim without an independent rerun. Open Math Agents also records the separate result for order five.",
+    "revision": "517a623033f3fa57f07c4f94563fe5d10b4da483",
+    "sha256": "87e6a6406fc029ad1afeaecb7655ceb3fcde5e8500c6ea17c4537a302ae62274"
+  },
+  "source_digest": "87e6a6406fc029ad1afeaecb7655ceb3fcde5e8500c6ea17c4537a302ae62274",
+  "sources": {
+    "README.md": {
+      "sha256": "87e6a6406fc029ad1afeaecb7655ceb3fcde5e8500c6ea17c4537a302ae62274"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Choose.Basic\nimport Mathlib.LinearAlgebra.Matrix.Charpoly.Basic\n\ndef mo515444Matrix (n : ℕ) : Matrix (Fin n) (Fin n) ℚ :=\n  fun i j => (Nat.choose (i.val + 1) j.val : ℚ)\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 1 ≤ n → n ≤ 100 → Irreducible (mo515444Matrix n).charpoly\n",
+    "state": "preparing",
+    "target_digest": "ad4c306132a4cf104500fd9f1ef23fd58c61d0ea1300c3154abc08c9657b469c"
+  },
+  "target_id": "proposition"
+}
